@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Library Book Search: MCP App
 
 A campus library tool built on the **Model Context Protocol (MCP)**. Students ask an LLM host (such as Claude) to find books, read descriptions, and save titles to a shared reading list. Results appear in an interactive view inside the chat.
@@ -228,3 +229,7 @@ The mock host is a stand-in. The final check is a run inside your chosen host (s
 ## Licence
 
 MIT. See `package.json`.
+=======
+# library-management
+MCP server for library book search using Open Library API. Includes tools, resources, interactive UI (MCP Apps), and a standalone web app
+>>>>>>> 97ffeadfc249b7406d86a5444fbc3f4cbcd061e7
