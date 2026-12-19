@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Library Book Search: MCP App
 
 A campus library tool built on the **Model Context Protocol (MCP)**. Students ask an LLM host (such as Claude) to find books, read descriptions, and save titles to a shared reading list. Results appear in an interactive view inside the chat.
